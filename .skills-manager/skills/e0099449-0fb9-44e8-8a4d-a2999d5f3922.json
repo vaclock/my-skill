@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e0099449-0fb9-44e8-8a4d-a2999d5f3922",
+  "path": "game-ui",
+  "path_key": "game-ui",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}
