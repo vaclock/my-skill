@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ab809ebf-af94-436f-abb3-5dd07ef59a9a",
+  "path": "pixelfx",
+  "path_key": "pixelfx",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "patch-gg/pixelfx/pixelfx",
+    "subpath": "skills/pixelfx",
+    "branch": null
+  }
+}
