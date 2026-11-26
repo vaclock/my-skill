@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1828ccdd-6e45-4298-a0b9-4ab00fdca3d6",
+  "path": "low-risk-entrepreneurship",
+  "path_key": "low-risk-entrepreneurship",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}
