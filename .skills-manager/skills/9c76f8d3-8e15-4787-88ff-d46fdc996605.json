@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9c76f8d3-8e15-4787-88ff-d46fdc996605",
+  "path": "papercraft",
+  "path_key": "papercraft",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "xikhar/papercraft/papercraft",
+    "subpath": "skills/papercraft",
+    "branch": null
+  }
+}
